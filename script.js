@@ -66,11 +66,11 @@ function retoContarVocales(texto) {
 function retoCalculadora(number1, number2, operation) {  
   // Usa funciones internas para sumar, restar, multiplicar y dividir.
   
-  if(operation.toLowerCase() === "suma"){
+  if(operation === "suma"){
     
     return `${number1} + ${number2} = ${number1 + number2} `;
     
-  }else if(operation.toLowerCase() === "restar"){
+  }else if(operation.toLowerCase() === "resta"){
     
     return `${number1} - ${number2} = ${number1 - number2} `;
     
