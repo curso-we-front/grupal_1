@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Retos de programación básicos</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-900 text-slate-100">
+  <main class="max-w-3xl mx-auto p-6 space-y-10">
+    <header class="mb-6 text-center">
+      <h1 class="text-3xl font-bold">Retos de programación (nivel básico)</h1>
+      <p class="text-slate-400">Completa la lógica de cada función en <code class="text-sky-300">script.js</code>.</p>
+    </header>
+
+    <!-- Reto 1 -->
+    <section class="bg-slate-800/60 border border-slate-700 rounded-2xl p-5 shadow-xl">
+      <h2 class="text-xl font-semibold mb-4">Reto 1 · ¿Par o impar?</h2>
+      <div class="flex gap-3 items-stretch">
+        <input id="r1-numero" type="number" placeholder="Escribe un número" class="flex-1 rounded-xl bg-slate-900/70 border border-slate-700 px-4 py-2 outline-none focus:ring-2 focus:ring-sky-400" />
+        <button id="r1-btn" class="px-5 py-2 font-semibold rounded-xl bg-gradient-to-r from-sky-400 to-indigo-400 text-slate-900">Comprobar</button>
+      </div>
+      <div id="r1-resultado" class="hidden mt-4 rounded-xl border border-slate-700 bg-slate-900/70 p-4">
+        <p class="text-sm text-slate-400 mb-1">Resultado</p>
+        <div id="r1-resultado-texto" class="text-lg font-mono"></div>
+      </div>
+      <p id="r1-mensaje" class="mt-3 text-sm text-amber-300 hidden"></p>
+    </section>
+
+    <!-- Reto 2 -->
+    <section class="bg-slate-800/60 border border-slate-700 rounded-2xl p-5 shadow-xl">
+      <h2 class="text-xl font-semibold mb-4">Reto 2 · Contar hasta N</h2>
+      <div class="flex gap-3 items-stretch">
+        <input id="r2-n" type="number" placeholder="Escribe un número N" class="flex-1 rounded-xl bg-slate-900/70 border border-slate-700 px-4 py-2 outline-none focus:ring-2 focus:ring-sky-400" />
+        <button id="r2-btn" class="px-5 py-2 font-semibold rounded-xl bg-gradient-to-r from-sky-400 to-indigo-400 text-slate-900">Contar</button>
+      </div>
+      <div id="r2-resultado" class="hidden mt-4 rounded-xl border border-slate-700 bg-slate-900/70 p-4">
+        <p class="text-sm text-slate-400 mb-1">Resultado</p>
+        <div id="r2-resultado-texto" class="text-lg font-mono whitespace-pre-wrap"></div>
+      </div>
+      <p id="r2-mensaje" class="mt-3 text-sm text-amber-300 hidden"></p>
+    </section>
+
+    <!-- Reto 3 -->
+    <section class="bg-slate-800/60 border border-slate-700 rounded-2xl p-5 shadow-xl">
+      <h2 class="text-xl font-semibold mb-4">Reto 3 · Tabla de multiplicar</h2>
+      <div class="flex gap-3 items-stretch">
+        <input id="r3-num" type="number" placeholder="Número" class="flex-1 rounded-xl bg-slate-900/70 border border-slate-700 px-4 py-2 outline-none focus:ring-2 focus:ring-sky-400" />
+        <button id="r3-btn" class="px-5 py-2 font-semibold rounded-xl bg-gradient-to-r from-sky-400 to-indigo-400 text-slate-900">Generar</button>
+      </div>
+      <div id="r3-resultado" class="hidden mt-4 rounded-xl border border-slate-700 bg-slate-900/70 p-4">
+        <p class="text-sm text-slate-400 mb-1">Resultado</p>
+        <div id="r3-resultado-texto" class="text-lg font-mono whitespace-pre-wrap"></div>
+      </div>
+      <p id="r3-mensaje" class="mt-3 text-sm text-amber-300 hidden"></p>
+    </section>
+
+    <!-- Reto 4 -->
+    <section class="bg-slate-800/60 border border-slate-700 rounded-2xl p-5 shadow-xl">
+      <h2 class="text-xl font-semibold mb-4">Reto 4 · Contar vocales</h2>
+      <div class="flex gap-3 items-stretch">
+        <input id="r4-texto" type="text" placeholder="Palabra o frase" class="flex-1 rounded-xl bg-slate-900/70 border border-slate-700 px-4 py-2 outline-none focus:ring-2 focus:ring-sky-400" />
+        <button id="r4-btn" class="px-5 py-2 font-semibold rounded-xl bg-gradient-to-r from-sky-400 to-indigo-400 text-slate-900">Contar</button>
+      </div>
+      <div id="r4-resultado" class="hidden mt-4 rounded-xl border border-slate-700 bg-slate-900/70 p-4">
+        <p class="text-sm text-slate-400 mb-1">Resultado</p>
+        <div id="r4-resultado-texto" class="text-lg font-mono"></div>
+      </div>
+      <p id="r4-mensaje" class="mt-3 text-sm text-amber-300 hidden"></p>
+    </section>
+
+    <!-- Reto 5 -->
+    <section class="bg-slate-800/60 border border-slate-700 rounded-2xl p-5 shadow-xl">
+      <h2 class="text-xl font-semibold mb-4">Reto 5 · Calculadora simple</h2>
+      <div class="flex gap-3 items-stretch mb-3">
+        <input id="r5-a" type="number" placeholder="Número A" class="flex-1 rounded-xl bg-slate-900/70 border border-slate-700 px-4 py-2 outline-none focus:ring-2 focus:ring-sky-400" />
+        <input id="r5-b" type="number" placeholder="Número B" class="flex-1 rounded-xl bg-slate-900/70 border border-slate-700 px-4 py-2 outline-none focus:ring-2 focus:ring-sky-400" />
+      </div>
+      <div class="flex gap-3 items-stretch">
+        <select id="r5-op" class="flex-1 rounded-xl bg-slate-900/70 border border-slate-700 px-4 py-2">
+          <option value="suma">Suma</option>
+          <option value="resta">Resta</option>
+          <option value="multiplicar">Multiplicar</option>
+          <option value="dividir">Dividir</option>
+        </select>
+        <button id="r5-btn" class="px-5 py-2 font-semibold rounded-xl bg-gradient-to-r from-sky-400 to-indigo-400 text-slate-900">Calcular</button>
+      </div>
+      <div id="r5-resultado" class="hidden mt-4 rounded-xl border border-slate-700 bg-slate-900/70 p-4">
+        <p class="text-sm text-slate-400 mb-1">Resultado</p>
+        <div id="r5-resultado-texto" class="text-lg font-mono"></div>
+      </div>
+      <p id="r5-mensaje" class="mt-3 text-sm text-amber-300 hidden"></p>
+    </section>
+  </main>
+  <script>
+// === Interfaz (NO editar) ===
+
+// Helpers
+function mostrarResultado(idBox, idOut, idMsg, resultado) {
+  const box = document.querySelector(idBox);
+  const out = document.querySelector(idOut);
+  const msg = document.querySelector(idMsg);
+  msg.classList.add("hidden");
+  out.textContent = resultado;
+  box.classList.remove("hidden");
+  box.setAttribute("aria-live", "polite");
+}
+
+function mostrarError(idBox, idMsg, mensaje) {
+  const box = document.querySelector(idBox);
+  const msg = document.querySelector(idMsg);
+  box.classList.add("hidden");
+  msg.textContent = mensaje;
+  msg.classList.remove("hidden");
+}
+
+// Reto 1
+const r1Btn = document.querySelector("#r1-btn");
+r1Btn.addEventListener("click", () => {
+  const value = document.querySelector("#r1-numero").value.trim();
+  const n = Number(value);
+  if (value === "" || Number.isNaN(n)) {
+    mostrarError("#r1-resultado", "#r1-mensaje", "Introduce un número válido.");
+    return;
+  }
+  const resultado = retoParImpar(n);
+  mostrarResultado("#r1-resultado", "#r1-resultado-texto", "#r1-mensaje", resultado);
+});
+
+// Reto 2
+const r2Btn = document.querySelector("#r2-btn");
+r2Btn.addEventListener("click", () => {
+  const value = document.querySelector("#r2-n").value.trim();
+  const n = Number(value);
+  if (value === "" || Number.isNaN(n) || n < 1) {
+    mostrarError("#r2-resultado", "#r2-mensaje", "Introduce un número válido (>=1).");
+    return;
+  }
+  const resultado = retoContarHastaN(n);
+  mostrarResultado("#r2-resultado", "#r2-resultado-texto", "#r2-mensaje", resultado);
+});
+
+// Reto 3
+const r3Btn = document.querySelector("#r3-btn");
+r3Btn.addEventListener("click", () => {
+  const value = document.querySelector("#r3-num").value.trim();
+  const n = Number(value);
+  if (value === "" || Number.isNaN(n)) {
+    mostrarError("#r3-resultado", "#r3-mensaje", "Introduce un número válido.");
+    return;
+  }
+  const resultado = retoTablaMultiplicar(n);
+  mostrarResultado("#r3-resultado", "#r3-resultado-texto", "#r3-mensaje", resultado);
+});
+
+// Reto 4
+const r4Btn = document.querySelector("#r4-btn");
+r4Btn.addEventListener("click", () => {
+  const texto = document.querySelector("#r4-texto").value.trim();
+  if (texto === "") {
+    mostrarError("#r4-resultado", "#r4-mensaje", "Introduce un texto válido.");
+    return;
+  }
+  const resultado = retoContarVocales(texto);
+  mostrarResultado("#r4-resultado", "#r4-resultado-texto", "#r4-mensaje", resultado);
+});
+
+// Reto 5
+const r5Btn = document.querySelector("#r5-btn");
+r5Btn.addEventListener("click", () => {
+  const aVal = document.querySelector("#r5-a").value.trim();
+  const bVal = document.querySelector("#r5-b").value.trim();
+  const a = Number(aVal);
+  const b = Number(bVal);
+  const op = document.querySelector("#r5-op").value;
+
+  if (aVal === "" || bVal === "" || Number.isNaN(a) || Number.isNaN(b)) {
+    mostrarError("#r5-resultado", "#r5-mensaje", "Introduce números válidos.");
+    return;
+  }
+
+  const resultado = retoCalculadora(a, b, op);
+  mostrarResultado("#r5-resultado", "#r5-resultado-texto", "#r5-mensaje", resultado);
+});
+
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
