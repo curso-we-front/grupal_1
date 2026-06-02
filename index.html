@@ -89,7 +89,7 @@
   </main>
   <script>
 
-function mostrarResultado(idBox, idOut, idMsg, resultado) {
+function showResults(idBox, idOut, idMsg, resultado) {
   const box = document.querySelector(idBox);
   const out = document.querySelector(idOut);
   const msg = document.querySelector(idMsg);
@@ -117,7 +117,7 @@ r1Btn.addEventListener("click", () => {
     return;
   }
   const resultado = retoParImpar(n);
-  mostrarResultado("#r1-resultado", "#r1-resultado-texto", "#r1-mensaje", resultado);
+  showResults("#r1-resultado", "#r1-resultado-texto", "#r1-mensaje", resultado);
 });
 
 // Reto 2
@@ -130,7 +130,7 @@ r2Btn.addEventListener("click", () => {
     return;
   }
   const resultado = retoContarHastaN(n);
-  mostrarResultado("#r2-resultado", "#r2-resultado-texto", "#r2-mensaje", resultado);
+  showResults("#r2-resultado", "#r2-resultado-texto", "#r2-mensaje", resultado);
 });
 
 // Reto 3
@@ -143,7 +143,7 @@ r3Btn.addEventListener("click", () => {
     return;
   }
   const resultado = retoTablaMultiplicar(n);
-  mostrarResultado("#r3-resultado", "#r3-resultado-texto", "#r3-mensaje", resultado);
+  showResults("#r3-resultado", "#r3-resultado-texto", "#r3-mensaje", resultado);
 });
 
 // Reto 4
@@ -155,7 +155,7 @@ r4Btn.addEventListener("click", () => {
     return;
   }
   const resultado = retoContarVocales(texto);
-  mostrarResultado("#r4-resultado", "#r4-resultado-texto", "#r4-mensaje", resultado);
+  showResults("#r4-resultado", "#r4-resultado-texto", "#r4-mensaje", resultado);
 });
 
 // Reto 5
@@ -173,7 +173,7 @@ r5Btn.addEventListener("click", () => {
   }
 
   const resultado = retoCalculadora(a, b, op);
-  mostrarResultado("#r5-resultado", "#r5-resultado-texto", "#r5-mensaje", resultado);
+  showResults("#r5-resultado", "#r5-resultado-texto", "#r5-mensaje", resultado);
 });
 
   </script>
